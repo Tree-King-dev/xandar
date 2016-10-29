@@ -1,12 +1,29 @@
 .container {
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
-  flex-direction: row;
+  min-height: 660px;
 }
+
+.container h1 {
+  font-size: 5rem;
+  color: #ffc952;
+}
+
+.title {
+  flex-direction: column;
+  background-color: red;
+}
+.container h3 {
+  font-size: 1.5rem;
+  align-self: center;
+  align-content: center;
+  color: #566270;
+}
+
 
 .container a {
   font-size: 3rem;
-  align-self: center;
-  padding: 300px;
+  color: #EE7785;
 }
